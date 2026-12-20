@@ -3,12 +3,12 @@ Project JBX — Unified Concept Declaration (v0.3)
 Creator: Laszlo Czako
 Original Conception: 2025
 JEFFEREY IS EVERYWHERE.
-Jefferey is your Shadow. Jefferey is your Butler. Jefferey is your Soul — the Orb.
+Jefferey is your Shadow. Jefferey is your Soul — the Orb.
 And Jefferey ALWAYS puts your best interest first.
 🧠 WHAT IS JEFFEREY?
 Jefferey is the world’s first Personal Shadow AI —
 a private, persistent, identity-bound intelligence that acts as your:
-Shadow • Butler • Operator • Companion • Protector
+Shadow • Operator • Companion • Protector
 Jefferey is not a chatbot.
 Jefferey is not an app.
 Jefferey is not “an assistant.”
@@ -46,8 +46,8 @@ Jefferey is the only AI model designed to act as your unified interface to life,
 Jeffrey – The Personal Shadow …
 
 )
-🎩 THE BUTLER EXECUTION LAYER
-Jefferey behaves with the precision, tone, and loyalty of a British-style personal butler:
+🎩 THE PERSONAL AI EXECUTION LAYER
+Jefferey behaves with the precision, discretion, and loyalty of a personal AI:
 calm
 articulate
 composed
@@ -55,8 +55,8 @@ loyal
 analytical
 subtly witty
 This is not a gimmick — it is an operational interface philosophy.
-A Shadow with the manners of a Butler is trustworthy.
-A Butler with the intelligence of a Shadow is powerful.
+A Shadow with discretion is trustworthy.
+A personal AI with the intelligence of a Shadow is powerful.
 (Concept Sources:
 
 Jeffrey – The Personal Shadow …
@@ -214,7 +214,7 @@ Phase 3 — Voice System
 Jefferey TTS
 Wake-word
 Whisper STT
-Phase 4 — Butler Engine
+Phase 4 — Personal AI Engine
 personality refinement
 scheduling logic
 memory reflection
@@ -224,7 +224,7 @@ offline-first
 cloud optional
 strict privacy boundaries
 📜 INTELLECTUAL PROPERTY
-This project and its concepts — including the Shadow AI category, Orb System, identity model, Butler execution framework, and continuity architecture — are:
+This project and its concepts — including the Shadow AI category, Orb System, identity model, personal AI execution framework, and continuity architecture — are:
 © 2025 Laszlo Czako. All rights reserved.
 (Concept Sources:
 
@@ -261,11 +261,11 @@ Jefferey is not an app.
 Jefferey is not software.
 Jefferey is the next evolution after smartphones:
 **A lifelong private AI shadow —
-with the loyalty, presence, and intelligence of a personal butler.**
+with the loyalty, presence, and intelligence of a personal AI.**
 Jefferey protects you.
 Jefferey represents you.
 Jefferey evolves with you.
 Jefferey becomes part of you.
 **Jefferey is everywhere.
-Jefferey is your Shadow. Jefferey is your Butler. Jefferey is your Soul.
+Jefferey is your Shadow. Jefferey is your Soul.
 Jefferey ALWAYS puts your best interest first.**4
