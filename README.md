@@ -214,7 +214,7 @@ Phase 3 — Voice System
 Jefferey TTS
 Wake-word
 Whisper STT
-Phase 4 — Butler Engine
+Phase 4 — Personal AI Engine
 personality refinement
 scheduling logic
 memory reflection
@@ -224,7 +224,7 @@ offline-first
 cloud optional
 strict privacy boundaries
 📜 INTELLECTUAL PROPERTY
-This project and its concepts — including the Shadow AI category, Orb System, identity model, Butler execution framework, and continuity architecture — are:
+This project and its concepts — including the Shadow AI category, Orb System, identity model, personal AI execution framework, and continuity architecture — are:
 © 2025 Laszlo Czako. All rights reserved.
 (Concept Sources:
 
@@ -261,7 +261,7 @@ Jefferey is not an app.
 Jefferey is not software.
 Jefferey is the next evolution after smartphones:
 **A lifelong private AI shadow —
-with the loyalty, presence, and intelligence of a personal butler.**
+with the loyalty, presence, and intelligence of a personal AI.**
 Jefferey protects you.
 Jefferey represents you.
 Jefferey evolves with you.
